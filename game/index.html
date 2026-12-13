@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze of light and fog</title>
+<meta name="description" content="Carry a lantern through a seeded maze that only exists where its light has been. Find the brass key, gather embers, dodge wraiths, reach the mint gate.">
+<meta name="theme-color" content="#07131c">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #07131c; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Deep maze game: move with WASD or arrow keys, or click a lit corridor to walk there. Find the brass key and reach the mint exit gate."></canvas>
+<p id="status" role="status" aria-live="polite">Lantern Deep. Press Enter to start.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
